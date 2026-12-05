@@ -9,8 +9,8 @@ A car equipped with an MQ-135 pollution sensor, a NEO-6M GPS module, and a SIM76
 - 1x MQ-135
 - 1x NEO-6M
 - 1x SIM7600 (Or below)
-- 1x Motor Driver
+- 1x L928N Motor Driver
 - 4x Hobby Motors
 - 2x 18650 Lithium-Ion Batteries
 - 1x 18650 Battery pack (2x)
-- 
+- 1x Ultrasonic sensor
