@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<module moduleId="DC Mini Metal Gear Motor_2015fb8e9adee36c637bb22e371b121f_1" referenceFile="Level-Converter-v11.fzp" fritzingVersion="0.5.2b.02.18.4756">
+ <version>4</version>
+ <date>Mon Jul 20 2020</date>
+ <author>Pololu - Old Grey mod</author>
+ <description>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd">
+&lt;html>&lt;head>&lt;meta name="qrichtext" content="1" />&lt;style type="text/css">
+p, li { white-space: pre-wrap; }
+&lt;/style>&lt;/head>&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;">
+&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;">DC Mini Metal Gear Motor&lt;/p>&lt;/body>&lt;/html></description>
+ <title>DC Mini Metal Gear Motor</title>
+ <url/>
+ <tags>
+  <tag>Gear motor</tag>
+  <tag>DC motor</tag>
+  <tag>Motor</tag>
+ </tags>
+ <properties>
+  <property name="variant">variant 6</property>
+  <property name="family">dc motor</property>
+  <property name="layer"></property>
+  <property name="part number"></property>
+ </properties>
+ <views>
+  <breadboardView>
+   <layers image="breadboard/DC Mini Metal Gear Motor_65b6da214da7b8a712e591c1af76c25b_2_breadboard.svg">
+    <layer layerId="breadboard"/>
+   </layers>
+  </breadboardView>
+  <schematicView>
+   <layers image="schematic/DC Mini Metal Gear Motor_65b6da214da7b8a712e591c1af76c25b_2_schematic.svg">
+    <layer layerId="schematic"/>
+   </layers>
+  </schematicView>
+  <pcbView>
+   <layers image="pcb/DC Mini Metal Gear Motor_65b6da214da7b8a712e591c1af76c25b_2_pcb.svg">
+    <layer layerId="copper1"/>
+    <layer layerId="silkscreen"/>
+    <layer layerId="copper0"/>
+   </layers>
+  </pcbView>
+  <iconView>
+   <layers image="icon/DC Mini Metal Gear Motor_65b6da214da7b8a712e591c1af76c25b_2_icon.svg">
+    <layer layerId="icon"/>
+   </layers>
+  </iconView>
+ </views>
+ <connectors>
+  <connector name="IN1" id="connector2" type="male">
+   <description>IN1</description>
+   <views>
+    <breadboardView>
+     <p svgId="connector2pin" layer="breadboard" terminalId="connector2terminal"/>
+    </breadboardView>
+    <schematicView>
+     <p svgId="connector2pin" layer="schematic" terminalId="connector2terminal"/>
+    </schematicView>
+    <pcbView>
+     <p svgId="connector2pad" layer="copper0"/>
+     <p svgId="connector2pad" layer="copper1"/>
+    </pcbView>
+   </views>
+  </connector>
+  <connector name="IN2" id="connector3" type="male">
+   <description>IN2</description>
+   <views>
+    <breadboardView>
+     <p svgId="connector3pin" layer="breadboard" terminalId="connector3terminal"/>
+    </breadboardView>
+    <schematicView>
+     <p svgId="connector3pin" layer="schematic" terminalId="connector3terminal"/>
+    </schematicView>
+    <pcbView>
+     <p svgId="connector3pad" layer="copper0"/>
+     <p svgId="connector3pad" layer="copper1"/>
+    </pcbView>
+   </views>
+  </connector>
+ </connectors>
+ <buses>
+  <bus id="gnd">
+   <nodeMember connectorId="connector2"/>
+   <nodeMember connectorId="connector9"/>
+  </bus>
+ </buses>
+ <label>M</label>
+</module>

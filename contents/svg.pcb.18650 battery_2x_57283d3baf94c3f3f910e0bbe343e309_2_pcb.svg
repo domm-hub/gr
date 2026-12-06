@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.2"  width="0.14in" height="0.24in" baseProfile="tiny" viewBox="0 0 140 240">
+    <desc >
+        <referenceFile >jumper_2_100mil_pcb.svg</referenceFile>
+    </desc>
+    <desc >Fritzing footprint SVG</desc>
+    <g  gorn="0.2" id="silkscreen">
+        <line y1="20"  stroke="white" y2="220" x2="20" stroke-width="10" x1="20"/>
+        <line y1="220"  stroke="white" y2="220" x2="120" stroke-width="10" x1="20"/>
+        <line y1="220"  stroke="white" y2="20" x2="120" stroke-width="10" x1="120"/>
+        <line y1="20"  stroke="white" y2="20" x2="20" stroke-width="10" x1="120"/>
+        <line y1="55"  stroke="white" y2="20" x2="55" stroke-width="5" x1="20"/>
+        <!-- 120 -->
+    </g>
+    <g  gorn="0.3" id="copper1">
+        <g  gorn="0.3.0" id="copper0">
+            <rect  width="58" y="41" gorn="0.3.0.0" fill="none" stroke="rgb(255, 191, 0)" stroke-width="20" height="58" x="41" id="square"/>
+            <circle cy="70"  gorn="0.3.0.1" cx="70" fill="none" stroke="rgb(255, 191, 0)" stroke-width="20" r="29" id="connector0pin"/>
+            <circle cy="170"  gorn="0.3.0.2" cx="70" fill="none" stroke="rgb(255, 191, 0)" stroke-width="20" r="29" id="connector1pin"/>
+        </g>
+    </g>
+</svg>

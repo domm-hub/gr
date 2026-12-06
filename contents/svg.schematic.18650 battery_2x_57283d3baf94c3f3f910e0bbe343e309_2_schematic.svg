@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.2"  width="0.41in" y="0in" gorn="0" height="0.31600004in" x="0in" id="svg23" viewBox="0 0 410 316.00004">
+    <metadata  id="metadata29">
+        <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+            <cc:Work xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:about="">
+                <dc:format xmlns:dc="http://purl.org/dc/elements/1.1/">image/svg+xml</dc:format>
+                <dc:type xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+            </cc:Work>
+        </rdf:RDF>
+    </metadata>
+    <defs  id="defs27"/>
+    <desc  id="desc2">
+        <referenceFile >18650-battery-holder-alt_1_schematic.svg</referenceFile>
+    </desc>
+    <g  gorn="0.3" id="schematic">
+        <line y1="8.000001" stroke-linecap="round"  gorn="0.3.0" class="other" stroke="#000000" y2="308.00006" x2="154.86179" stroke-width="16" x1="154.86179" id="line4"/>
+        <line y1="108.00002" stroke-linecap="round"  gorn="0.3.1" class="other" stroke="#000000" y2="208.00002" x2="204.8618" stroke-width="16" x1="204.8618" id="line6"/>
+        <line y1="8.000001" stroke-linecap="round"  gorn="0.3.2" class="other" stroke="#000000" y2="308.00006" x2="254.8618" stroke-width="16" x1="254.8618" id="line8"/>
+        <line y1="108.00002" stroke-linecap="round"  gorn="0.3.3" class="other" stroke="#000000" y2="208.00002" x2="304.86182" stroke-width="16" x1="304.86182" id="line10"/>
+        <line y1="158.00002" stroke-linecap="round"  gorn="0.3.4" class="other" stroke="#000000" y2="158.00002" x2="144.86179" stroke-width="6" x1="104.86179" id="line12"/>
+        <text text-anchor="middle"  y="143.41655" gorn="0.3.5" class="text" fill="#8c8c8c" stroke="none" font-family="Droid Sans" stroke-width="0" x="354.86179" font-size="34.7222" id="text16">2</text>
+        <text text-anchor="middle"  y="143.41655" gorn="0.3.6" class="text" fill="#8c8c8c" stroke="none" font-family="Droid Sans" stroke-width="0" x="54.861763" font-size="34.7222" id="text20">1</text>
+        <line y1="158.00002" stroke-linecap="round"  gorn="0.3.7" class="pin" stroke="#787878" y2="158.00002" x2="104.86179" stroke-width="9.72221" x1="4.8618374" id="connector0pin" connectorname="+"/>
+        <rect  width="10" y="153.00003" gorn="0.3.8" class="terminal" fill="none" stroke="none" stroke-width="0" height="10" x="-1.8672754e-05" id="connector0terminal"/>
+        <line y1="158.00002" stroke-linecap="round"  gorn="0.3.9" class="pin" stroke="#787878" y2="158.00002" x2="304.86182" stroke-width="9.72221" x1="404.86298" id="connector1pin" connectorname="-"/>
+        <rect  width="10" y="153.00003" gorn="0.3.10" class="terminal" fill="none" stroke="none" stroke-width="0" height="10" x="399.99997" id="connector1terminal"/>
+    </g>
+</svg>

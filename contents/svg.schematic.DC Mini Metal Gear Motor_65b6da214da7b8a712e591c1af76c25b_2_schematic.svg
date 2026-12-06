@@ -1,0 +1,256 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!-- Created with Fritzing (http://www.fritzing.org/) -->
+<svg xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 12.24 29.5" x="0in" baseProfile="tiny" y="0in" height="0.409722in" width="0.17in" version="1.2">
+    <desc >
+        <referenceFile >mmgm_schem.svg</referenceFile>
+    </desc>
+    <g partID="854673520" >
+        <g  gorn="0.1.0" id="schematic">
+            <path  fill="#FFFFFF" stroke-width="0.9" stroke="#000000" d="M11.88,14.75c0,-2.17,-1.199,-4.058,-2.973,-5.04L9.72,9.70999L9.72,3.95l-3.6,0l-3.6,0l0,5.76l0.813,0c-1.772,0.981999,-2.974,2.87,-2.974,5.04s1.201,4.059,2.974,5.04L2.52,19.79l0,5.761l3.6,0l3.6,0L9.72,19.79L8.906,19.79C10.679,18.809,11.88,16.92,11.88,14.75z"/>
+            <g transform="matrix(1, 0, 0, 1, 4.3203, 16.2754)" >
+                <g >
+                    <g >
+                        <g >
+                            <g >
+                                <g >
+                                    <g >
+                                        <g >
+                                            <g >
+                                                <g >
+                                                    <g >
+                                                        <g >
+                                                            <text  font-size="4.25" gorn="0.1.0.1.0.0.0.0.0.0.0.0.0.0.0.0" id="label" font-family="DroidSans">M</text>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+            <line  fill="none" y2="9.70999" x1="2.52" stroke-width="0.9" x2="2.52" stroke-linecap="round" stroke="#000000" y1="3.95"/>
+            <line  fill="none" y2="3.95" x1="2.52" stroke-width="0.9" x2="6.12" stroke-linecap="round" stroke="#000000" y1="3.95"/>
+            <line  fill="none" y2="3.95" x1="6.12" stroke-width="0.9" x2="9.72" stroke-linecap="round" stroke="#000000" y1="3.95"/>
+            <line  fill="none" y2="9.70999" x1="9.72" stroke-width="0.9" x2="9.72" stroke-linecap="round" stroke="#000000" y1="3.95"/>
+            <line  fill="none" y2="19.79" x1="9.72" stroke-width="0.9" x2="9.72" stroke-linecap="round" stroke="#000000" y1="25.551"/>
+            <line  fill="none" y2="25.551" x1="9.72" stroke-width="0.9" x2="6.12" stroke-linecap="round" stroke="#000000" y1="25.551"/>
+            <line  fill="none" y2="25.551" x1="6.12" stroke-width="0.9" x2="2.52" stroke-linecap="round" stroke="#000000" y1="25.551"/>
+            <line  fill="none" y2="19.79" x1="2.52" stroke-width="0.9" x2="2.52" stroke-linecap="round" stroke="#000000" y1="25.551"/>
+            <line  fill="none" y2="3.95" x1="6.12" stroke-width="0.75" x2="6.12" stroke-linecap="round" stroke="#8C8C8C" y1="0.35" gorn="0.1.0.10" id="connector2pin" stroke-miterlimit="10"/>
+            <rect  fill="none" x="6.11925" stroke-width="0" stroke="none" y="-0.02935" height="0.0087" width="0.0015" gorn="0.1.0.11" id="connector2terminal"/>
+            <line  fill="none" y2="25.551" x1="6.12" stroke-width="0.75" x2="6.12" stroke-linecap="round" stroke="#8C8C8C" y1="29.15" gorn="0.1.0.12" id="connector3pin" stroke-miterlimit="10"/>
+            <rect  fill="none" x="6.11925" stroke-width="0" stroke="none" y="29.5207" height="0.008698" width="0.0015" gorn="0.1.0.13" id="connector3terminal"/>
+            <circle cy="14.75"  fill="none" cx="6.12" stroke-width="0.9" stroke="#000000" r="5.76"/>
+            <g  fill="none" d="M6.448,1.094L6.448,0L5.776,0L5.761,1.094L6.448,1.094z" gorn="0.1.0.15" id="connector0terminal"/>
+            <g transform="matrix(1, 0, 0, 1, 7.2441, 2.6348)" >
+                <g >
+                    <g >
+                        <g >
+                            <g >
+                                <g >
+                                    <g >
+                                        <g >
+                                            <g >
+                                                <g >
+                                                    <g >
+                                                        <g >
+                                                            <text  fill="#8C8C8C" font-size="2.5" font-family="DroidSans">1</text>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+            <g transform="matrix(1, 0, 0, 1, 2.40594, 0.864304)" >
+                <g >
+                    <g >
+                        <g >
+                            <g >
+                                <g >
+                                    <g >
+                                        <g >
+                                            <g >
+                                                <g >
+                                                    <g >
+                                                        <g >
+                                                            <g >
+                                                                <g transform="rotate(270)" >
+                                                                    <g >
+                                                                        <g >
+                                                                            <g >
+                                                                                <g >
+                                                                                    <g >
+                                                                                        <g >
+                                                                                            <g >
+                                                                                                <g >
+                                                                                                    <g >
+                                                                                                        <g >
+                                                                                                            <g >
+                                                                                                                <g >
+                                                                                                                    <g transform="matrix(0, 1, -1, 0, -6.5263, 2.7464)" >
+                                                                                                                        <g >
+                                                                                                                            <g >
+                                                                                                                                <g >
+                                                                                                                                    <g >
+                                                                                                                                        <g >
+                                                                                                                                            <g >
+                                                                                                                                                <g >
+                                                                                                                                                    <g >
+                                                                                                                                                        <g >
+                                                                                                                                                            <g >
+                                                                                                                                                                <g >
+                                                                                                                                                                    <text  fill="#787878" font-size="3.5" font-family="DroidSans">+</text>
+                                                                                                                                                                </g>
+                                                                                                                                                            </g>
+                                                                                                                                                        </g>
+                                                                                                                                                    </g>
+                                                                                                                                                </g>
+                                                                                                                                            </g>
+                                                                                                                                        </g>
+                                                                                                                                    </g>
+                                                                                                                                </g>
+                                                                                                                            </g>
+                                                                                                                        </g>
+                                                                                                                    </g>
+                                                                                                                </g>
+                                                                                                            </g>
+                                                                                                        </g>
+                                                                                                    </g>
+                                                                                                </g>
+                                                                                            </g>
+                                                                                        </g>
+                                                                                    </g>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+            <g  fill="none" d="M6.495,28.516l-0.75,0L5.745,29.5l0.75,0L6.495,28.516z" gorn="0.1.0.18" id="connector1terminal"/>
+            <g transform="matrix(1, 0, 0, 1, 7.2441, 28.5156)" >
+                <g >
+                    <g >
+                        <g >
+                            <g >
+                                <g >
+                                    <g >
+                                        <g >
+                                            <g >
+                                                <g >
+                                                    <g >
+                                                        <g >
+                                                            <text  fill="#8C8C8C" font-size="2.5" font-family="DroidSans">2</text>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+            <g transform="matrix(1, 0, 0, 1, 2.40594, 11.0243)" >
+                <g >
+                    <g >
+                        <g >
+                            <g >
+                                <g >
+                                    <g >
+                                        <g >
+                                            <g >
+                                                <g >
+                                                    <g >
+                                                        <g >
+                                                            <g >
+                                                                <g transform="rotate(270)" >
+                                                                    <g >
+                                                                        <g >
+                                                                            <g >
+                                                                                <g >
+                                                                                    <g >
+                                                                                        <g >
+                                                                                            <g >
+                                                                                                <g >
+                                                                                                    <g >
+                                                                                                        <g >
+                                                                                                            <g >
+                                                                                                                <g >
+                                                                                                                    <g transform="matrix(0, 1, -1, 0, -13.1007, 3.0257)" >
+                                                                                                                        <g >
+                                                                                                                            <g >
+                                                                                                                                <g >
+                                                                                                                                    <g >
+                                                                                                                                        <g >
+                                                                                                                                            <g >
+                                                                                                                                                <g >
+                                                                                                                                                    <g >
+                                                                                                                                                        <g >
+                                                                                                                                                            <g >
+                                                                                                                                                                <g >
+                                                                                                                                                                    <text  fill="#787878" font-size="3.5" font-family="DroidSans">-</text>
+                                                                                                                                                                </g>
+                                                                                                                                                            </g>
+                                                                                                                                                        </g>
+                                                                                                                                                    </g>
+                                                                                                                                                </g>
+                                                                                                                                            </g>
+                                                                                                                                        </g>
+                                                                                                                                    </g>
+                                                                                                                                </g>
+                                                                                                                            </g>
+                                                                                                                        </g>
+                                                                                                                    </g>
+                                                                                                                </g>
+                                                                                                            </g>
+                                                                                                        </g>
+                                                                                                    </g>
+                                                                                                </g>
+                                                                                            </g>
+                                                                                        </g>
+                                                                                    </g>
+                                                                                </g>
+                                                                            </g>
+                                                                        </g>
+                                                                    </g>
+                                                                </g>
+                                                            </g>
+                                                        </g>
+                                                    </g>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

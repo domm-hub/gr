@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!DOCTYPE svg>
+<!--Author: Richard Bruneau-->
+<!-- Generator: Adobe Illustrator 15.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg xmlns="http://www.w3.org/2000/svg" enable-background="new 0 0 99.21 62.36" gorn="0" height="0.866111in" id="Layer_2" version="1.1" viewBox="0 0 99.21 62.36" width="1.37792in" x="0px" xml:space="preserve"  xmlns:xml="http://www.w3.org/XML/1998/namespace" y="0px">
+    <desc >
+        <referenceFile >MQ3_PCB_v1.svg</referenceFile>
+    </desc>
+    <g gorn="0.1" id="copper1" >
+        <g gorn="0.1.0" id="copper0" >
+            <circle cx="82.916" cy="20.447" fill="none" gorn="0.1.0.0" id="connector8pad" r="1.99" stroke="#F5BD18" stroke-miterlimit="10" stroke-width="1" />
+            <circle cx="82.916" cy="27.646" fill="none" gorn="0.1.0.1" id="connector9pad" r="1.99" stroke="#F5BD18" stroke-miterlimit="10" stroke-width="1" />
+            <circle cx="82.916" cy="34.847" fill="none" gorn="0.1.0.2" id="connector10pad" r="1.99" stroke="#F5BD18" stroke-miterlimit="10" stroke-width="1" />
+            <circle cx="82.916" cy="42.047" fill="none" gorn="0.1.0.3" id="connector11pin" r="1.99" stroke="#F5BD18" stroke-miterlimit="10" stroke-width="1" />
+        </g>
+    </g>
+</svg>
