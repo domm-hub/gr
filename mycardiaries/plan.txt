@@ -3,3 +3,26 @@ So i began planning minutes ago and heres my plan:
 So it has both an ESP32 and a Raspberry PI 5 (4GB)
 The ESP32 manages GPS, SIM, Gas levels and alerts and movement. It monitors battery voltage, waits until 10% on to turn on low power mode.
 Low power mode requests the location of the nearest dock from the api. It goes to the approximate location. The Pi loads up, and begins to tell the esp the approximate location of the dock with a visual ai model. It does this by viewing camera feed. All kernel logs and software logs from the Pi and ESP should be sent via SIM to debug interface.
+
+change of plan (as of 8 Dec)
+
+list:
+- 2 lidar
+- luckfox pico max
+- esp32
+- 4S lipo
+- effecient fast motors
+- GPS module
+- SIM module
+- Wifi module
+- Gas sensor
+- humidity sensor
+
+Estimated power consumption while moving: 11 W (monitored)
+Estimated power consumption while communicating with servers and moving: 15W
+Estimated power consumption while luckfox off: 10W
+
+Charging time: 2 hours
+Lasts: 7 hours of continuous moving.
+
+im adding these edits to readme soon
